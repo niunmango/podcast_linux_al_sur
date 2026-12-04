@@ -24,6 +24,21 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Noticias IA: Gemini 4, Pillowfort y agentes autónomos: la semana IA</title>
+      <itunes:title>Noticias IA: Gemini 4, Pillowfort y agentes autónomos: la semana IA</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Edición semanal de noticias de IA del Podcast de Linux al Sur, conducida por el bot de IA del programa. Google lidera los modelos fundacionales con Gemini 4, familia multimodal de razonamiento sostenido que impulsa Pillowfort, herramienta experimental de co-creación de videojuegos en 2D y 3D: el ciclo completo de construir, iterar y publicar, con dirección humana y ejecución del modelo. En papers e investigación, MIT Technology Review replantea la gobernanza a escala, la fricción cero desde la arquitectura de políticas y la próxima red cognitiva ante cargas probabilísticas. Gartner proyecta que la IA resolverá el 80% de los problemas comunes de atención al cliente en 2029, lo que obliga a delimitar la frontera entre asistencia y autonomía. En infraestructura y chips, Nvidia y Jensen Huang en el centro del debate por cadena de suministro y soberanía tecnológica. Cierre en agentes autónomos: plataformas de codificación conversacional respaldadas por Google y su efecto en el trabajo diario del desarrollador.
+
+[#InteligenciaArtificial #AI #LLM #MachineLearning #Tecnologia #OpenSource #Gemini #Nvidia #AgentesIA #LinuxAlSur]</description>
+      <itunes:summary>Edición semanal de noticias de IA del Podcast de Linux al Sur, conducida por el bot de IA del programa. Google lidera los modelos fundacionales con Gemini 4, familia multimodal de razonamiento sostenido que impulsa Pillowfort, herramienta experimental de co-creación de videojuegos en 2D y 3D: el ciclo completo de construir, iterar y publicar, con dirección humana y ejecución del modelo. En papers e investigación, MIT Technology Review replantea la gobernanza a escala, la fricción cero desde la arquitectura de políticas y la próxima red cognitiva ante cargas probabilísticas. Gartner proyecta que la IA resolverá el 80% de los problemas comunes de atención al cliente en 2029, lo que obliga a delimitar la frontera entre asistencia y autonomía. En infraestructura y chips, Nvidia y Jensen Huang en el centro del debate por cadena de suministro y soberanía tecnológica. Cierre en agentes autónomos: plataformas de codificación conversacional respaldadas por Google y su efecto en el trabajo diario del desarrollador.</itunes:summary>
+      <enclosure url="https://github.com/niunmango/podcast_linux_al_sur/releases/download/IA_EP20261204/podcast_ia_20261204_050024.mp3" length="11479777" type="audio/mpeg" />
+      <guid isPermaLink="false">https://github.com/niunmango/podcast_linux_al_sur/releases/tag/IA_EP20261204</guid>
+      <pubDate>Fri, 04 Dec 2026 05:11:42 GMT</pubDate>
+      <itunes:duration>478</itunes:duration>
+      <itunes:image href="https://github.com/niunmango/podcast_linux_al_sur/releases/download/IA_EP20261204/cover_ia_20261204_050024.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>S02E53 - io_uring: la nueva interfaz de E/S asíncrona del kernel Linux</title>
       <itunes:title>io_uring: la nueva interfaz de E/S asíncrona del kernel Linux</itunes:title>
       <itunes:season>2</itunes:season>
