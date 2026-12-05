@@ -24,6 +24,21 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Noticias: Linux al Sur: Kernel, Desktop, Apps y Gaming</title>
+      <itunes:title>Noticias: Linux al Sur: Kernel, Desktop, Apps y Gaming</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Bienvenidos a la edición semanal de 'Podcast de Linux al Sur'. Este episodio analiza cuatro ejes del ecosistema libre. En el núcleo del sistema, el kernel recibe avances: el controlador TLMI de Lenovo para ThinkPad/Station/Center, la retirada de Jani Nikula del controlador DRM i915 y del código de pantalla Xe, y el proyecto de eliminación de las scatterlists para mejorar bloques, red y criptografía. En escritorio y distribuciones, systemd lanza su segunda versión 263, Canonical unifica guías de UI y servidor y TideMail introduce un cliente de correo panelizado y fácil de configurar
+
+#Linux #OpenSource #Kernel #Ubuntu #GamingOnLinux</description>
+      <itunes:summary>Bienvenidos a la edición semanal de 'Podcast de Linux al Sur'. Este episodio analiza cuatro ejes del ecosistema libre. En el núcleo del sistema, el kernel recibe avances: el controlador TLMI de Lenovo para ThinkPad/Station/Center, la retirada de Jani Nikula del controlador DRM i915 y del código de pantalla Xe, y el proyecto de eliminación de las scatterlists para mejorar bloques, red y criptografía. En escritorio y distribuciones, systemd lanza su segunda versión 263, Canonical unifica guías de UI y servidor y TideMail introduce un cliente de correo panelizado y fácil de configurar</itunes:summary>
+      <enclosure url="https://github.com/niunmango/podcast_linux_al_sur/releases/download/EP20261205/podcast_20261205_060053.mp3" length="11316370" type="audio/mpeg" />
+      <guid isPermaLink="false">https://github.com/niunmango/podcast_linux_al_sur/releases/tag/EP20261205</guid>
+      <pubDate>Sat, 05 Dec 2026 06:14:08 GMT</pubDate>
+      <itunes:duration>471</itunes:duration>
+      <itunes:image href="https://github.com/niunmango/podcast_linux_al_sur/releases/download/EP20261205/cover_20261205_060053.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Noticias IA: Gemini 4, Pillowfort y agentes autónomos: la semana IA</title>
       <itunes:title>Noticias IA: Gemini 4, Pillowfort y agentes autónomos: la semana IA</itunes:title>
       <itunes:episodeType>full</itunes:episodeType>
