@@ -24,6 +24,23 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>S02E54 - Evita contenedores root en Kubernetes con OPA y Gatekeeper</title>
+      <itunes:title>Evita contenedores root en Kubernetes con OPA y Gatekeeper</itunes:title>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>54</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Descubre cómo prevenir que un contenedor se ejecute como root y acceda a volúmenes críticos en Kubernetes sin depender de la buena voluntad del equipo. Usamos Open Policy Agent y Gatekeeper para definir políticas declarativas que bloquean privilegios excesivos, limitan recursos y exigen imágenes de registros confiables. La política se aplica en el momento de admisión, rechazando solicitudes inseguras antes de que el contenedor exista. Además, Gatekeeper permite auditoría previa y mutación de solicitudes, facilitando la transición gradual desde observación hasta aplicación estricta. Esta capa de seguridad se integra con espacios de nombres, garantizando etiquetas, cuotas y límites por entorno. Implementa una regla única que prohíbe contenedores privilegiados y usuarios root, y protege tu clúster de vulnerabilidades inesperadas. Empieza revisando violaciones, luego bloquea lo crítico y adapta las políticas a desarrollo, pruebas y producción.
+
+#Kubernetes #OpenPolicyAgent #Gatekeeper #SeguridadTecnológica #DevSecOps</description>
+      <itunes:summary>Descubre cómo prevenir que un contenedor se ejecute como root y acceda a volúmenes críticos en Kubernetes sin depender de la buena voluntad del equipo. Usamos Open Policy Agent y Gatekeeper para definir políticas declarativas que bloquean privilegios excesivos, limitan recursos y exigen imágenes de registros confiables. La política se aplica en el momento de admisión, rechazando solicitudes inseguras antes de que el contenedor exista. Además, Gatekeeper permite auditoría previa y mutación de solicitudes, facilitando la transición gradual desde observación hasta aplicación estricta. Esta capa de seguridad se integra con espacios de nombres, garantizando etiquetas, cuotas y límites por entorno. Implementa una regla única que prohíbe contenedores privilegiados y usuarios root, y protege tu clúster de vulnerabilidades inesperadas. Empieza revisando violaciones, luego bloquea lo crítico y adapta las políticas a desarrollo, pruebas y producción.</itunes:summary>
+      <enclosure url="https://github.com/niunmango/podcast_linux_al_sur/releases/download/S02E54/S02E54.mp3" length="16812204" type="audio/mpeg" />
+      <guid isPermaLink="false">https://github.com/niunmango/podcast_linux_al_sur/releases/tag/S02E54</guid>
+      <pubDate>Thu, 10 Dec 2026 07:07:37 GMT</pubDate>
+      <itunes:duration>700</itunes:duration>
+      <itunes:image href="https://github.com/niunmango/podcast_linux_al_sur/releases/download/S02E54/portada.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Noticias: Linux al Sur: Kernel, Desktop, Apps y Gaming</title>
       <itunes:title>Noticias: Linux al Sur: Kernel, Desktop, Apps y Gaming</itunes:title>
       <itunes:episodeType>full</itunes:episodeType>
