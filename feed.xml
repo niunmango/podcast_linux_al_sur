@@ -24,6 +24,21 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Noticias IA: Apple HomeView 27.3, IA en Home, fraude financiero y agentes en Messages</title>
+      <itunes:title>Noticias IA: Apple HomeView 27.3, IA en Home, fraude financiero y agentes en Messages</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>En esta edición de Podcast de Linux al Sur repasamos los avances clave de la IA: Apple lanza HomeView 27.3, que permite conversar con asistentes como ChatGPT, Gemini y Claude directamente desde la pantalla inteligente, integrando LLMs como capa de servicio transversal. Un ingeniero de Google renuncia por preocupaciones de velocidad y uso militar, evidenciando tensiones entre innovación y seguridad. Amazon anuncia dispositivos móviles de IA para 2027, ampliando la presencia de modelos y agentes a wearables. El estudio de MIT Technology Review muestra cómo una plataforma de financiación redujo la fricción de solicitud mediante ML en tiempo real, automatizando verificación documental y detección de patrones. En robótica, Amazon reactiva su programa de reparto autónomo en Texas, con robots que combinan percepción multimodal y planificación de rutas en entornos no estructurados, impulsando pruebas de refuerzo y visión por computadora a gran escala. Finalmente, el agente Instinct llega a Google Messages mediante RCS, ofreciendo interacción directa desde la mensajería.
+
+#InteligenciaArtificial #AI #LLM #MachineLearning #Tecnologia #OpenSource</description>
+      <itunes:summary>En esta edición de Podcast de Linux al Sur repasamos los avances clave de la IA: Apple lanza HomeView 27.3, que permite conversar con asistentes como ChatGPT, Gemini y Claude directamente desde la pantalla inteligente, integrando LLMs como capa de servicio transversal. Un ingeniero de Google renuncia por preocupaciones de velocidad y uso militar, evidenciando tensiones entre innovación y seguridad. Amazon anuncia dispositivos móviles de IA para 2027, ampliando la presencia de modelos y agentes a wearables. El estudio de MIT Technology Review muestra cómo una plataforma de financiación redujo la fricción de solicitud mediante ML en tiempo real, automatizando verificación documental y detección de patrones. En robótica, Amazon reactiva su programa de reparto autónomo en Texas, con robots que combinan percepción multimodal y planificación de rutas en entornos no estructurados, impulsando pruebas de refuerzo y visión por computadora a gran escala. Finalmente, el agente Instinct llega a Google Messages mediante RCS, ofreciendo interacción directa desde la mensajería.</itunes:summary>
+      <enclosure url="https://github.com/niunmango/podcast_linux_al_sur/releases/download/IA_EP20261211/podcast_ia_20261211_050055.mp3" length="11874765" type="audio/mpeg" />
+      <guid isPermaLink="false">https://github.com/niunmango/podcast_linux_al_sur/releases/tag/IA_EP20261211</guid>
+      <pubDate>Fri, 11 Dec 2026 05:20:32 GMT</pubDate>
+      <itunes:duration>494</itunes:duration>
+      <itunes:image href="https://github.com/niunmango/podcast_linux_al_sur/releases/download/IA_EP20261211/cover_ia_20261211_050055.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>S02E54 - Evita contenedores root en Kubernetes con OPA y Gatekeeper</title>
       <itunes:title>Evita contenedores root en Kubernetes con OPA y Gatekeeper</itunes:title>
       <itunes:season>2</itunes:season>
