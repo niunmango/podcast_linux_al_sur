@@ -24,6 +24,21 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Noticias: Kernel, KDE, Ubuntu y Gaming: Lo más hot de Linux al Sur</title>
+      <itunes:title>Noticias: Kernel, KDE, Ubuntu y Gaming: Lo más hot de Linux al Sur</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>En esta edición de Podcast de Linux al Sur repasamos los titulares que marcaron la semana en el ecosistema libre. En el kernel, Linus Torvalds propone un tope razonable a la longitud de nombres de archivo y se discuten avances del planificador EEVDF para CPUs heterogéneas, mientras la fusión de correcciones en FUSE 7.4 mejora la gestión de rutas largas. Home Assistant 26.12.2 corrige una vulnerabilidad en orjson que permitía eludir la autenticación. En el mundo del escritorio, KDE avanza con Plasma 6.9, activando por defecto el ajuste automático de brillo y refinando Dolphin con vista en columnas, además de pulir Krita y Kdenlive. Canonical introduce criptografía post‑cuántica en Ubuntu 24.04 LTS, reforzando la seguridad a largo plazo. Finalmente, las capas de compatibilidad y la API Vulkan reciben mejoras que facilitan la ejecución de títulos de Windows y aprovechan al máximo el hardware gráfico moderno.
+
+#Linux #OpenSource #Kernel #Ubuntu #GamingOnLinux</description>
+      <itunes:summary>En esta edición de Podcast de Linux al Sur repasamos los titulares que marcaron la semana en el ecosistema libre. En el kernel, Linus Torvalds propone un tope razonable a la longitud de nombres de archivo y se discuten avances del planificador EEVDF para CPUs heterogéneas, mientras la fusión de correcciones en FUSE 7.4 mejora la gestión de rutas largas. Home Assistant 26.12.2 corrige una vulnerabilidad en orjson que permitía eludir la autenticación. En el mundo del escritorio, KDE avanza con Plasma 6.9, activando por defecto el ajuste automático de brillo y refinando Dolphin con vista en columnas, además de pulir Krita y Kdenlive. Canonical introduce criptografía post‑cuántica en Ubuntu 24.04 LTS, reforzando la seguridad a largo plazo. Finalmente, las capas de compatibilidad y la API Vulkan reciben mejoras que facilitan la ejecución de títulos de Windows y aprovechan al máximo el hardware gráfico moderno.</itunes:summary>
+      <enclosure url="https://github.com/niunmango/podcast_linux_al_sur/releases/download/EP20261212/podcast_20261212_132316.mp3" length="11978488" type="audio/mpeg" />
+      <guid isPermaLink="false">https://github.com/niunmango/podcast_linux_al_sur/releases/tag/EP20261212</guid>
+      <pubDate>Sat, 12 Dec 2026 13:26:59 GMT</pubDate>
+      <itunes:duration>499</itunes:duration>
+      <itunes:image href="https://github.com/niunmango/podcast_linux_al_sur/releases/download/EP20261212/cover_20261212_132316.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Noticias IA: Apple HomeView 27.3, IA en Home, fraude financiero y agentes en Messages</title>
       <itunes:title>Noticias IA: Apple HomeView 27.3, IA en Home, fraude financiero y agentes en Messages</itunes:title>
       <itunes:episodeType>full</itunes:episodeType>
