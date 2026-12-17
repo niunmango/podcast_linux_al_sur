@@ -24,6 +24,23 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>S02E55 - GitOps con ArgoCD: Despliegues declarativos y trazabilidad total</title>
+      <itunes:title>GitOps con ArgoCD: Despliegues declarativos y trazabilidad total</itunes:title>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>55</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Descubre cómo GitOps transforma la gestión de Kubernetes usando ArgoCD. Aprende a usar Git como única fuente de verdad, sincronizar clusters automáticamente, revertir cambios con un click y mantener auditoría completa. Ideal para desarrolladores y DevOps que buscan despliegues seguros y reproducibles.
+
+#GitOps #ArgoCD #Kubernetes #DevOps #CloudNative</description>
+      <itunes:summary>Descubre cómo GitOps transforma la gestión de Kubernetes usando ArgoCD. Aprende a usar Git como única fuente de verdad, sincronizar clusters automáticamente, revertir cambios con un click y mantener auditoría completa. Ideal para desarrolladores y DevOps que buscan despliegues seguros y reproducibles.</itunes:summary>
+      <enclosure url="https://github.com/niunmango/podcast_linux_al_sur/releases/download/S02E55/S02E55.mp3" length="17585225" type="audio/mpeg" />
+      <guid isPermaLink="false">https://github.com/niunmango/podcast_linux_al_sur/releases/tag/S02E55</guid>
+      <pubDate>Thu, 17 Dec 2026 07:02:58 GMT</pubDate>
+      <itunes:duration>732</itunes:duration>
+      <itunes:image href="https://github.com/niunmango/podcast_linux_al_sur/releases/download/S02E55/portada.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Noticias: Kernel, KDE, Ubuntu y Gaming: Lo más hot de Linux al Sur</title>
       <itunes:title>Noticias: Kernel, KDE, Ubuntu y Gaming: Lo más hot de Linux al Sur</itunes:title>
       <itunes:episodeType>full</itunes:episodeType>
