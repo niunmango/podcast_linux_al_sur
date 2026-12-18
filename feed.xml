@@ -24,6 +24,21 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Noticias IA: IA en tiempo real, bots superan humanos y amenazas a la privacidad</title>
+      <itunes:title>Noticias IA: IA en tiempo real, bots superan humanos y amenazas a la privacidad</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Thinking Machines lanza preview de su modelo IA en tiempo real con latencia reducida para asistentes de voz y monitoreo continuo, mientras OpenAI retrasa su dispositivo inteligente para enfocarse en aplicaciones empresariales. La investigación académica adopta metodologías rigorosas para evaluar modelos y MIT Technology Review destaca soluciones a problemas matemáticos complejos. Cloudflare revela que los bots superan a usuarios humanos en internet, exigiendo nuevas técnicas de detección. Meredith Whittaker advierte que la IA podría comprometer la mensajería privada en dos años mediante cifrado post-cuántico. LG anuncia software AI sidekick para monitores 2027 vía AIbyME.
+
+#InteligenciaArtificial #AI #LLM #MachineLearning #Tecnologia #OpenSource</description>
+      <itunes:summary>Thinking Machines lanza preview de su modelo IA en tiempo real con latencia reducida para asistentes de voz y monitoreo continuo, mientras OpenAI retrasa su dispositivo inteligente para enfocarse en aplicaciones empresariales. La investigación académica adopta metodologías rigorosas para evaluar modelos y MIT Technology Review destaca soluciones a problemas matemáticos complejos. Cloudflare revela que los bots superan a usuarios humanos en internet, exigiendo nuevas técnicas de detección. Meredith Whittaker advierte que la IA podría comprometer la mensajería privada en dos años mediante cifrado post-cuántico. LG anuncia software AI sidekick para monitores 2027 vía AIbyME.</itunes:summary>
+      <enclosure url="https://github.com/niunmango/podcast_linux_al_sur/releases/download/IA_EP20261218/podcast_ia_20261218_050049.mp3" length="12570035" type="audio/mpeg" />
+      <guid isPermaLink="false">https://github.com/niunmango/podcast_linux_al_sur/releases/tag/IA_EP20261218</guid>
+      <pubDate>Fri, 18 Dec 2026 05:05:09 GMT</pubDate>
+      <itunes:duration>523</itunes:duration>
+      <itunes:image href="https://github.com/niunmango/podcast_linux_al_sur/releases/download/IA_EP20261218/cover_ia_20261218_050049.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>S02E55 - GitOps con ArgoCD: Despliegues declarativos y trazabilidad total</title>
       <itunes:title>GitOps con ArgoCD: Despliegues declarativos y trazabilidad total</itunes:title>
       <itunes:season>2</itunes:season>
