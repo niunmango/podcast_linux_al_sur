@@ -24,6 +24,21 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Noticias: Linux al Sur #75: Kernel 6.10, KWin multi-GPU, Git SHA-256 y Wine 11.0</title>
+      <itunes:title>Noticias: Linux al Sur #75: Kernel 6.10, KWin multi-GPU, Git SHA-256 y Wine 11.0</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Repasamos las noticias más destacadas del ecosistema Linux. En kernel: BlueZ avanza con Meson, Rust y migración de dominio; Snapdragon X2 Elite Extreme muestra buen rendimiento ARM; Git 2.98 RC2 prepara la transición a SHA-256. En escritorio: KWin de KDE Plasma 7.9 mejora multi-GPU con DRM/EGL; Ubuntu 27.04 snapshot 2 con construcción reproducible y GCC 16 por defecto. En aplicaciones: MDZip presenta formato autocontenido para documentación técnica. En gaming: Wine 11.0 candidate con 50 correcciones de errores. Todo en este episodio semanal.
+
+#Linux #OpenSource #Kernel #Ubuntu #GamingOnLinux #KDE #Git #Wine #ARM #Bluetooth</description>
+      <itunes:summary>Repasamos las noticias más destacadas del ecosistema Linux. En kernel: BlueZ avanza con Meson, Rust y migración de dominio; Snapdragon X2 Elite Extreme muestra buen rendimiento ARM; Git 2.98 RC2 prepara la transición a SHA-256. En escritorio: KWin de KDE Plasma 7.9 mejora multi-GPU con DRM/EGL; Ubuntu 27.04 snapshot 2 con construcción reproducible y GCC 16 por defecto. En aplicaciones: MDZip presenta formato autocontenido para documentación técnica. En gaming: Wine 11.0 candidate con 50 correcciones de errores. Todo en este episodio semanal.</itunes:summary>
+      <enclosure url="https://github.com/niunmango/podcast_linux_al_sur/releases/download/EP20261219/podcast_20261219_060055.mp3" length="11842397" type="audio/mpeg" />
+      <guid isPermaLink="false">https://github.com/niunmango/podcast_linux_al_sur/releases/tag/EP20261219</guid>
+      <pubDate>Sat, 19 Dec 2026 06:04:09 GMT</pubDate>
+      <itunes:duration>493</itunes:duration>
+      <itunes:image href="https://github.com/niunmango/podcast_linux_al_sur/releases/download/EP20261219/cover_20261219_060055.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Noticias IA: IA en tiempo real, bots superan humanos y amenazas a la privacidad</title>
       <itunes:title>Noticias IA: IA en tiempo real, bots superan humanos y amenazas a la privacidad</itunes:title>
       <itunes:episodeType>full</itunes:episodeType>
