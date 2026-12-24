@@ -24,6 +24,23 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>S02E56 - Btrfs: Snapshots, Subvolúmenes y Deduplicación para un Sistema de Archivos Inteligente</title>
+      <itunes:title>Btrfs: Snapshots, Subvolúmenes y Deduplicación para un Sistema de Archivos Inteligente</itunes:title>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>56</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Descubre cómo Btrfs transforma la gestión de almacenamiento en Linux con snapshots instantáneos, subvolúmenes organizados y deduplicación de bloques. Aprende a aplicar estas herramientas en entornos de desarrollo y servidores para respaldos seguros, ahorro de espacio y recuperación rápida.
+
+#Btrfs #Linux #SistemasDeArchivos #Snapshots #Deduplicación</description>
+      <itunes:summary>Descubre cómo Btrfs transforma la gestión de almacenamiento en Linux con snapshots instantáneos, subvolúmenes organizados y deduplicación de bloques. Aprende a aplicar estas herramientas en entornos de desarrollo y servidores para respaldos seguros, ahorro de espacio y recuperación rápida.</itunes:summary>
+      <enclosure url="https://github.com/niunmango/podcast_linux_al_sur/releases/download/S02E56/S02E56.mp3" length="17806646" type="audio/mpeg" />
+      <guid isPermaLink="false">https://github.com/niunmango/podcast_linux_al_sur/releases/tag/S02E56</guid>
+      <pubDate>Thu, 24 Dec 2026 07:03:03 GMT</pubDate>
+      <itunes:duration>741</itunes:duration>
+      <itunes:image href="https://github.com/niunmango/podcast_linux_al_sur/releases/download/S02E56/portada.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Noticias: Linux al Sur #75: Kernel 6.10, KWin multi-GPU, Git SHA-256 y Wine 11.0</title>
       <itunes:title>Noticias: Linux al Sur #75: Kernel 6.10, KWin multi-GPU, Git SHA-256 y Wine 11.0</itunes:title>
       <itunes:episodeType>full</itunes:episodeType>
