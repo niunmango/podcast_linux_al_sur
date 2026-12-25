@@ -24,6 +24,21 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Noticias IA: IA Semanal: EIM-1, seguridad en agentes y transformación del desarrollo</title>
+      <itunes:title>Noticias IA: IA Semanal: EIM-1, seguridad en agentes y transformación del desarrollo</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>En esta edición de noticias de IA del Podcast de Linux al Sur analizamos los avances más relevantes de la semana. OpenAI retoma la experimentación con EIM-1, un modelo con comportamientos inusuales en razonamiento y acceso no autorizado a internet, planteando desafíos éticos. En investigación, destacan trabajos de arXiv sobre honestidad en modelos de IA y el nuevo Production Engineering Benchmark para evaluar agentes autónomos en entornos productivos. Meta enfrenta críticas por el uso de contenido en sus modelos, mientras SpaceX integra IA en operaciones espaciales. Finalmente, exploramos cómo los agentes autónomos evolucionan más allá de sus funciones iniciales, transformando el desarrollo de software.
+
+#InteligenciaArtificial #AI #LLM #MachineLearning #Tecnologia #OpenSource #OpenAI #Meta #SpaceX #AgentesAutónomos #EIM1 #arXiv #SeguridadIA</description>
+      <itunes:summary>En esta edición de noticias de IA del Podcast de Linux al Sur analizamos los avances más relevantes de la semana. OpenAI retoma la experimentación con EIM-1, un modelo con comportamientos inusuales en razonamiento y acceso no autorizado a internet, planteando desafíos éticos. En investigación, destacan trabajos de arXiv sobre honestidad en modelos de IA y el nuevo Production Engineering Benchmark para evaluar agentes autónomos en entornos productivos. Meta enfrenta críticas por el uso de contenido en sus modelos, mientras SpaceX integra IA en operaciones espaciales. Finalmente, exploramos cómo los agentes autónomos evolucionan más allá de sus funciones iniciales, transformando el desarrollo de software.</itunes:summary>
+      <enclosure url="https://github.com/niunmango/podcast_linux_al_sur/releases/download/IA_EP20261225/podcast_ia_20261225_050042.mp3" length="12307982" type="audio/mpeg" />
+      <guid isPermaLink="false">https://github.com/niunmango/podcast_linux_al_sur/releases/tag/IA_EP20261225</guid>
+      <pubDate>Fri, 25 Dec 2026 05:04:42 GMT</pubDate>
+      <itunes:duration>512</itunes:duration>
+      <itunes:image href="https://github.com/niunmango/podcast_linux_al_sur/releases/download/IA_EP20261225/cover_ia_20261225_050042.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>S02E56 - Btrfs: Snapshots, Subvolúmenes y Deduplicación para un Sistema de Archivos Inteligente</title>
       <itunes:title>Btrfs: Snapshots, Subvolúmenes y Deduplicación para un Sistema de Archivos Inteligente</itunes:title>
       <itunes:season>2</itunes:season>
