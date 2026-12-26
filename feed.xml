@@ -24,6 +24,21 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Noticias: Kernel 7.5, Backdoor en Debian, Ruby 4.1 y Gaming en Linux - Noticias Podcast de Linux al Sur</title>
+      <itunes:title>Noticias: Kernel 7.5, Backdoor en Debian, Ruby 4.1 y Gaming en Linux - Noticias Podcast de Linux al Sur</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>En esta edición destacamos las mejoras críticas en el subsistema de sonido del kernel 7.5 con IA y la protección ESMTP para VMs. LWN revela una puerta trasera en anacron de Debian versions 2.3-46 a 2.3-53. Ruby 4.1 incorpora ZJIT y criptografía postcuántica. Distrobox 2.0 reescrito en Go. Actualizaciones en virtualización gráfica y expansión de compatibilidad gaming.
+
+#Linux #OpenSource #Kernel #Debian #Ruby #GamingOnLinux #Distrobox #Seguridad</description>
+      <itunes:summary>En esta edición destacamos las mejoras críticas en el subsistema de sonido del kernel 7.5 con IA y la protección ESMTP para VMs. LWN revela una puerta trasera en anacron de Debian versions 2.3-46 a 2.3-53. Ruby 4.1 incorpora ZJIT y criptografía postcuántica. Distrobox 2.0 reescrito en Go. Actualizaciones en virtualización gráfica y expansión de compatibilidad gaming.</itunes:summary>
+      <enclosure url="https://github.com/niunmango/podcast_linux_al_sur/releases/download/EP20261226/podcast_20261226_060102.mp3" length="11579733" type="audio/mpeg" />
+      <guid isPermaLink="false">https://github.com/niunmango/podcast_linux_al_sur/releases/tag/EP20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 06:04:18 GMT</pubDate>
+      <itunes:duration>482</itunes:duration>
+      <itunes:image href="https://github.com/niunmango/podcast_linux_al_sur/releases/download/EP20261226/cover_20261226_060102.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Noticias IA: IA Semanal: EIM-1, seguridad en agentes y transformación del desarrollo</title>
       <itunes:title>Noticias IA: IA Semanal: EIM-1, seguridad en agentes y transformación del desarrollo</itunes:title>
       <itunes:episodeType>full</itunes:episodeType>
