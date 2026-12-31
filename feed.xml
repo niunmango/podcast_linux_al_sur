@@ -24,6 +24,23 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>S02E57 - Parcheo en Vivo: kpatch vs kslice para Actualizaciones Sin Reinicio</title>
+      <itunes:title>Parcheo en Vivo: kpatch vs kslice para Actualizaciones Sin Reinicio</itunes:title>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>57</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Descubre cómo kpatch y ksplice permiten actualizar el núcleo de Linux sin interrupciones. Exploramos sus arquitecturas, ventajas, limitaciones y flujos de trabajo para mantener sistemas críticos operando 24/7.
+
+#ParcheoEnVivo #kpatch #ksplice #Linux #SysAdmin</description>
+      <itunes:summary>Descubre cómo kpatch y ksplice permiten actualizar el núcleo de Linux sin interrupciones. Exploramos sus arquitecturas, ventajas, limitaciones y flujos de trabajo para mantener sistemas críticos operando 24/7.</itunes:summary>
+      <enclosure url="https://github.com/niunmango/podcast_linux_al_sur/releases/download/S02E57/S02E57.mp3" length="15822276" type="audio/mpeg" />
+      <guid isPermaLink="false">https://github.com/niunmango/podcast_linux_al_sur/releases/tag/S02E57</guid>
+      <pubDate>Thu, 31 Dec 2026 07:03:35 GMT</pubDate>
+      <itunes:duration>659</itunes:duration>
+      <itunes:image href="https://github.com/niunmango/podcast_linux_al_sur/releases/download/S02E57/portada.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Noticias: Kernel 7.5, Backdoor en Debian, Ruby 4.1 y Gaming en Linux - Noticias Podcast de Linux al Sur</title>
       <itunes:title>Noticias: Kernel 7.5, Backdoor en Debian, Ruby 4.1 y Gaming en Linux - Noticias Podcast de Linux al Sur</itunes:title>
       <itunes:episodeType>full</itunes:episodeType>
