@@ -24,6 +24,21 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Noticias IA: Edición Semanal IA: LLMs, Papers, Seguridad y Agentes Autónomos</title>
+      <itunes:title>Noticias IA: Edición Semanal IA: LLMs, Papers, Seguridad y Agentes Autónomos</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Repasamos los avances y desafíos de los modelos fundacionales y LLMs, desde los retrasos de Apple y OpenAI hasta la integración de Gemini en Google Docs. Destacamos tres papers que expanden la IA más allá del texto: resultados matemáticos inéditos, visión polémica de Alexandr Wang sobre una sociedad post-IA y pronósticos de XPeng sobre robótica humanaide. El foco energético llega con Meta anunciando un centro de datos en Louisiana con consumo 3x mayor a lo estimado. Cierre con agentes de software que dotan a desarrolladores de capacidades de razonamiento sofisticadas.
+
+#InteligenciaArtificial #AI #LLM #MachineLearning #Tecnologia #OpenSource</description>
+      <itunes:summary>Repasamos los avances y desafíos de los modelos fundacionales y LLMs, desde los retrasos de Apple y OpenAI hasta la integración de Gemini en Google Docs. Destacamos tres papers que expanden la IA más allá del texto: resultados matemáticos inéditos, visión polémica de Alexandr Wang sobre una sociedad post-IA y pronósticos de XPeng sobre robótica humanaide. El foco energético llega con Meta anunciando un centro de datos en Louisiana con consumo 3x mayor a lo estimado. Cierre con agentes de software que dotan a desarrolladores de capacidades de razonamiento sofisticadas.</itunes:summary>
+      <enclosure url="https://github.com/niunmango/podcast_linux_al_sur/releases/download/IA_EP20270101/podcast_ia_20270101_050057.mp3" length="11603925" type="audio/mpeg" />
+      <guid isPermaLink="false">https://github.com/niunmango/podcast_linux_al_sur/releases/tag/IA_EP20270101</guid>
+      <pubDate>Fri, 01 Jan 2027 05:04:02 GMT</pubDate>
+      <itunes:duration>483</itunes:duration>
+      <itunes:image href="https://github.com/niunmango/podcast_linux_al_sur/releases/download/IA_EP20270101/cover_ia_20270101_050057.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>S02E57 - Parcheo en Vivo: kpatch vs kslice para Actualizaciones Sin Reinicio</title>
       <itunes:title>Parcheo en Vivo: kpatch vs kslice para Actualizaciones Sin Reinicio</itunes:title>
       <itunes:season>2</itunes:season>
