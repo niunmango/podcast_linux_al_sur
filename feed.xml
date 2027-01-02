@@ -24,6 +24,21 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Noticias: Kernel 6.5, systemd security, AMDGPU HDR y gaming en Linux</title>
+      <itunes:title>Noticias: Kernel 6.5, systemd security, AMDGPU HDR y gaming en Linux</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Repasamos consolidaciones en la rama 6.5 del kernel: refuerzo de virtualización con expansión del equipo Hyper-V/Azure y algoritmos de IA para detección de amenazas Wi-Fi. Lennart Poettering publica nueva documentación de seguridad de systemd. Igalia impulsa soporte HDR para AMDGPU con contribuciones de Melissa Wen. Steam revela 4.4% de usuarios en Linux. Además: actualizaciones de seguridad en Debian, Fedora y SUSE, y 15 distribuciones emergentes para 2027.
+
+#Linux #OpenSource #Kernel #Ubuntu #GamingOnLinux #systemd #AMDGPU #SteamDeck</description>
+      <itunes:summary>Repasamos consolidaciones en la rama 6.5 del kernel: refuerzo de virtualización con expansión del equipo Hyper-V/Azure y algoritmos de IA para detección de amenazas Wi-Fi. Lennart Poettering publica nueva documentación de seguridad de systemd. Igalia impulsa soporte HDR para AMDGPU con contribuciones de Melissa Wen. Steam revela 4.4% de usuarios en Linux. Además: actualizaciones de seguridad en Debian, Fedora y SUSE, y 15 distribuciones emergentes para 2027.</itunes:summary>
+      <enclosure url="https://github.com/niunmango/podcast_linux_al_sur/releases/download/EP20270102/podcast_20270102_060101.mp3" length="12484371" type="audio/mpeg" />
+      <guid isPermaLink="false">https://github.com/niunmango/podcast_linux_al_sur/releases/tag/EP20270102</guid>
+      <pubDate>Sat, 02 Jan 2027 06:04:14 GMT</pubDate>
+      <itunes:duration>520</itunes:duration>
+      <itunes:image href="https://github.com/niunmango/podcast_linux_al_sur/releases/download/EP20270102/cover_20270102_060101.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Noticias IA: Edición Semanal IA: LLMs, Papers, Seguridad y Agentes Autónomos</title>
       <itunes:title>Noticias IA: Edición Semanal IA: LLMs, Papers, Seguridad y Agentes Autónomos</itunes:title>
       <itunes:episodeType>full</itunes:episodeType>
